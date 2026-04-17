@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<Open_Mod_Manager_Repository>
+  <uuid>f3ee0510-87c7-42f7-bf1c-dd9514989011</uuid>
+  <title>vCVW-5 SG Mods</title>
+  <downpath>files/</downpath>
+  <references count="0">
+    <mod ident="CH Military Asset Pack Germany" file="CH Military Asset Pack Germany.zip" bytes="7060826238" xxhsum="c7aadfd9fa8e1be8" category="" />
+    <mod ident="CH Military Asset Pack Russia" file="CH Military Asset Pack Russia.zip" bytes="19065705215" xxhsum="7beff9390299d488" category="" />
+    <mod ident="CH Military Asset Pack Sweden" file="CH Military Asset Pack Sweden.zip" bytes="10902696553" xxhsum="3b0447a4eabf3ccf" category="" />
+    <mod ident="CH Military Asset Pack Turkey" file="CH Military Asset Pack Turkey.zip" bytes="86377663" xxhsum="bb7333ff11cfe323" category="" />
+    <mod ident="CH Military Asset Pack UK" file="CH Military Asset Pack UK.zip" bytes="5893493357" xxhsum="9f961bdb18820d13" category="" />
+    <mod ident="CH Military Asset Pack Ukraine" file="CH Military Asset Pack Ukraine.zip" bytes="1701020498" xxhsum="bab4ad4b3d70b664" category="" />
+    <mod ident="CH Military Asset Pack USA" file="CH Military Asset Pack USA.zip" bytes="11978545699" xxhsum="27a541e3ca2bb74c" category="" />
+    <mod ident="VNAO_T45" file="VNAO_T45.zip" bytes="829801177" xxhsum="78fb1e1253bab71d" category="" />
+    <mod ident="Military_Aircraft_Mod_V1.7.1a" file="Military_Aircraft_Mod_V1.7.1a.zip" bytes="193032587" xxhsum="21d2d1599dbcf002" category="" />
+    <mod ident="Civil Aircraft Mod V0.87" file="Civil Aircraft Mod V0.87.zip" bytes="924677541" xxhsum="28183667b30a1616" category="" />
+    <mod ident="CH Military Asset Pack China" file="CH Military Asset Pack China.zip" bytes="7045148163" xxhsum="20cdc9df4efd1c64" category="" />
+    <mod ident="CH Military Asset Pack Iran" file="CH Military Asset Pack Iran.zip" bytes="309484894" xxhsum="7cae1dc70ad8277f" category="" />
+    <mod ident="CLP_P-8_Poseidon_MOD_v1.2.0922" file="CLP_P-8_Poseidon_MOD_v1.2.0922.zip" bytes="49932970" xxhsum="065b921508648576" category="" />
+    <mod ident="CLP_E7a" file="CLP_E7a.zip" bytes="79685343" xxhsum="a72dc89d61023c45" category="" />
+  </references>
+</Open_Mod_Manager_Repository>
